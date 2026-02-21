@@ -1,0 +1,106 @@
+═══════════════════════════════════════════════════════════
+   INFINITYFREE DEPLOYMENT CHECKLIST - ASHTHA LOVE WEBSITE
+═══════════════════════════════════════════════════════════
+
+Your Domain: ashtha.great-site.net
+Date: February 13, 2026
+
+───────────────────────────────────────────────────────────
+STEP 1: PREPARE FILES ✓
+───────────────────────────────────────────────────────────
+[✓] Anniversary date updated to 2026-02-23
+[ ] Files ready to upload
+
+───────────────────────────────────────────────────────────
+STEP 2: UPLOAD FILES TO INFINITYFREE
+───────────────────────────────────────────────────────────
+[ ] Login to InfinityFree control panel
+[ ] Open File Manager
+[ ] Navigate to htdocs folder
+[ ] Upload these files/folders:
+    [ ] index.html
+    [ ] story.html
+    [ ] gallery.php
+    [ ] gallery.html
+    [ ] reasons.html
+    [ ] letters.html
+    [ ] anniversary.html
+    [ ] future.html
+    [ ] .htaccess
+    [ ] admin/ (entire folder)
+    [ ] assets/ (entire folder)
+    [ ] db/ (entire folder)
+
+───────────────────────────────────────────────────────────
+STEP 3: CREATE DATABASE
+───────────────────────────────────────────────────────────
+[ ] Click "MySQL Databases" in control panel
+[ ] Create new database (name: ashtha_love)
+[ ] SAVE these details:
+    Database Name: _______________________________
+    Username: _____________________________________
+    Password: _____________________________________
+    Hostname: _____________________________________
+
+───────────────────────────────────────────────────────────
+STEP 4: IMPORT DATABASE
+───────────────────────────────────────────────────────────
+[ ] Click "phpMyAdmin" button
+[ ] Select your database
+[ ] Click "Import" tab
+[ ] Choose file: ashtha_love.sql
+[ ] Click "Go"
+[ ] Wait for success message
+
+───────────────────────────────────────────────────────────
+STEP 5: UPDATE CONFIG FILE
+───────────────────────────────────────────────────────────
+[ ] In File Manager, open: htdocs/db/config.php
+[ ] Update these values:
+    $host = 'YOUR_HOSTNAME';
+    $dbname = 'YOUR_DATABASE_NAME';
+    $username = 'YOUR_USERNAME';
+    $password = 'YOUR_PASSWORD';
+[ ] Save the file
+
+───────────────────────────────────────────────────────────
+STEP 6: TEST YOUR WEBSITE
+───────────────────────────────────────────────────────────
+[ ] Visit: http://ashtha.great-site.net
+[ ] Test home page loads
+[ ] Test gallery.php shows photos
+[ ] Test all navigation links
+[ ] Test admin login:
+    URL: http://ashtha.great-site.net/admin/login.php
+    Username: admin
+    Password: ashtha2026
+
+───────────────────────────────────────────────────────────
+STEP 7: FINAL TOUCHES
+───────────────────────────────────────────────────────────
+[ ] Change admin password (via Settings)
+[ ] Upload more photos if needed
+[ ] Add love reasons
+[ ] Add love letters
+[ ] Test on mobile device
+[ ] Test all animations work
+
+───────────────────────────────────────────────────────────
+🎉 YOU'RE LIVE!
+───────────────────────────────────────────────────────────
+[ ] Website working perfectly
+[ ] Ready to share on February 23, 2026
+
+═══════════════════════════════════════════════════════════
+
+IMPORTANT NOTES:
+• DNS can take 30 mins - 72 hours to propagate
+• Use Ctrl+Shift+R to hard refresh browser
+• Keep database credentials safe
+• Test everything before sharing
+
+NEED HELP?
+• Read: DEPLOYMENT_STEPS.md (detailed guide)
+• InfinityFree Forum: forum.infinityfree.com
+
+═══════════════════════════════════════════════════════════

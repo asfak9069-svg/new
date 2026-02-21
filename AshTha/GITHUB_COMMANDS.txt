@@ -1,0 +1,171 @@
+═══════════════════════════════════════════════════════════
+   GITHUB PUSH COMMANDS - QUICK REFERENCE
+═══════════════════════════════════════════════════════════
+
+📍 YOUR PROJECT LOCATION:
+C:\xampp\htdocs\AshTha
+
+───────────────────────────────────────────────────────────
+STEP 1: OPEN GIT BASH OR COMMAND PROMPT
+───────────────────────────────────────────────────────────
+
+Right-click in your project folder → "Git Bash Here"
+OR
+Open Command Prompt and run:
+cd C:\xampp\htdocs\AshTha
+
+───────────────────────────────────────────────────────────
+STEP 2: CONFIGURE GIT (FIRST TIME ONLY)
+───────────────────────────────────────────────────────────
+
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+
+───────────────────────────────────────────────────────────
+STEP 3: INITIALIZE GIT
+───────────────────────────────────────────────────────────
+
+git init
+
+───────────────────────────────────────────────────────────
+STEP 4: ADD ALL FILES
+───────────────────────────────────────────────────────────
+
+git add .
+
+───────────────────────────────────────────────────────────
+STEP 5: COMMIT FILES
+───────────────────────────────────────────────────────────
+
+git commit -m "Initial commit: AshTha anniversary website"
+
+───────────────────────────────────────────────────────────
+STEP 6: CREATE GITHUB REPOSITORY
+───────────────────────────────────────────────────────────
+
+1. Go to: https://github.com/
+2. Click "+" → "New repository"
+3. Name: AshTha-Love-Website
+4. Visibility: Private (keep it secret!)
+5. Click "Create repository"
+6. Copy the repository URL
+
+───────────────────────────────────────────────────────────
+STEP 7: CONNECT TO GITHUB
+───────────────────────────────────────────────────────────
+
+git remote add origin https://github.com/YOUR_USERNAME/AshTha-Love-Website.git
+
+⚠️ Replace YOUR_USERNAME with your actual GitHub username!
+
+───────────────────────────────────────────────────────────
+STEP 8: PUSH TO GITHUB
+───────────────────────────────────────────────────────────
+
+git push -u origin master
+
+OR (if using main branch):
+
+git push -u origin main
+
+───────────────────────────────────────────────────────────
+STEP 9: ENTER CREDENTIALS
+───────────────────────────────────────────────────────────
+
+Username: your_github_username
+Password: your_personal_access_token
+
+⚠️ NOT your GitHub password! Use Personal Access Token
+Get token from: https://github.com/settings/tokens
+
+───────────────────────────────────────────────────────────
+✅ DONE! CHECK YOUR GITHUB REPOSITORY
+───────────────────────────────────────────────────────────
+
+Visit: https://github.com/YOUR_USERNAME/AshTha-Love-Website
+
+───────────────────────────────────────────────────────────
+🔄 FUTURE UPDATES (AFTER FIRST PUSH)
+───────────────────────────────────────────────────────────
+
+When you make changes:
+
+git add .
+git commit -m "Updated photos"
+git push
+
+───────────────────────────────────────────────────────────
+📋 ALL COMMANDS IN ORDER (COPY-PASTE)
+───────────────────────────────────────────────────────────
+
+cd C:\xampp\htdocs\AshTha
+git init
+git add .
+git commit -m "Initial commit: AshTha anniversary website"
+git remote add origin https://github.com/YOUR_USERNAME/REPO_NAME.git
+git push -u origin master
+
+───────────────────────────────────────────────────────────
+🆘 COMMON ERRORS & FIXES
+───────────────────────────────────────────────────────────
+
+ERROR: "git is not recognized"
+FIX: Install Git from https://git-scm.com/downloads
+
+ERROR: "Permission denied"
+FIX: Use Personal Access Token instead of password
+
+ERROR: "Repository not found"
+FIX: Check repository URL is correct
+
+ERROR: "Failed to push"
+FIX: git pull origin master --allow-unrelated-histories
+     git push origin master
+
+───────────────────────────────────────────────────────────
+🔑 CREATE PERSONAL ACCESS TOKEN
+───────────────────────────────────────────────────────────
+
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token (classic)"
+3. Name: AshTha Project
+4. Check: "repo" (full control)
+5. Click "Generate token"
+6. COPY THE TOKEN (save it somewhere safe!)
+7. Use this token as password when pushing
+
+───────────────────────────────────────────────────────────
+🎯 QUICK CHECK COMMANDS
+───────────────────────────────────────────────────────────
+
+Check Git version:
+git --version
+
+Check current status:
+git status
+
+Check remote URL:
+git remote -v
+
+Check commit history:
+git log
+
+───────────────────────────────────────────────────────────
+📱 ALTERNATIVE: USE GITHUB DESKTOP
+───────────────────────────────────────────────────────────
+
+Download: https://desktop.github.com/
+
+1. Install GitHub Desktop
+2. Login with GitHub account
+3. Add existing repository
+4. Select: C:\xampp\htdocs\AshTha
+5. Publish repository
+6. Choose "Private"
+7. Done!
+
+═══════════════════════════════════════════════════════════
+
+Need help? Read: GIT_PUSH_GUIDE.md for detailed instructions
+
+═══════════════════════════════════════════════════════════
